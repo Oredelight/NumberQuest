@@ -2,7 +2,7 @@
 
 Number Quest is an adaptive K-5 math tutor that helps students understand *why* an answer is wrong, not only whether it is wrong. It combines visual math problems, immediate misconception-based feedback, skill progression, and a teacher-facing session summary powered by Google Gemini.
 
-Check it out here: https://number-quest-exincyxrx-bubs4.vercel.app/
+Check it out here: https://number-quest-chi.vercel.app/
 
 ## Highlights
 
